@@ -15,7 +15,7 @@ Bem-vindo ao meu GitHub! Sou um(a) desenvolvedor(a) apaixonado(a) por dados, ias
 ![Unity](https://img.shields.io/badge/-Unity-000000?style=flat-square&logo=unity&logoColor=white)
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Flask](https://img.shields.io/badge/-Flask-000000?style=flat-square&logo=flask)
-![SQLite](https://img.shields.io/badge/-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Postgresql](https://img.shields.io/badge/-postgresql-003B57?style=flat-square&logo=postgresql&logoColor=white)
 ![VS Code](https://img.shields.io/badge/-VSCode-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=AndreyMatBram&layout=compact&theme=dracula)
