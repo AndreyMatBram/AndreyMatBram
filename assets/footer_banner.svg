@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="56" viewBox="0 0 1200 56" role="img" aria-label="SlothForge Footer">
+  <defs>
+    <linearGradient id="footBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0b0808"/>
+      <stop offset="50%" stop-color="#181110"/>
+      <stop offset="100%" stop-color="#0b0808"/>
+    </linearGradient>
+    <linearGradient id="footLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3a2824" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#e85d1a"/>
+      <stop offset="50%" stop-color="#ffd166"/>
+      <stop offset="75%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#3a2824" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="56" rx="10" fill="url(#footBg)" stroke="#3a2824" stroke-width="1"/>
+  <rect x="100" y="0" width="1000" height="2.5" fill="url(#footLine)"/>
+  <text x="600" y="33" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#ffaa33" letter-spacing="1.2">SLOTHFORGE  ·  CALMA, PACIÊNCIA &amp; CONSISTÊNCIA  ·  BLOCKBENCH 3D</text>
+</svg>
